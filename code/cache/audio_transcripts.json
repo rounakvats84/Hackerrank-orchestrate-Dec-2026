@@ -1,0 +1,919 @@
+{
+  "version": 1,
+  "items": {
+    "media/amazon/grocery-feeding-a-household-1075967455322605.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 5.2,
+          "timestamp": "00:00–00:05.2",
+          "text": "With Amazon Grocery, you can finally spend less on all those vultures who eat your food"
+        },
+        {
+          "start_sec": 5.2,
+          "end_sec": 8.48,
+          "timestamp": "00:05.2–00:08.5",
+          "text": "like your kids and a bunch of other people's kids."
+        },
+        {
+          "start_sec": 8.48,
+          "end_sec": 10.48,
+          "timestamp": "00:08.5–00:10.5",
+          "text": "No Capacola?"
+        },
+        {
+          "start_sec": 10.48,
+          "end_sec": 11.48,
+          "timestamp": "00:10.5–00:11.5",
+          "text": "Uh, no."
+        },
+        {
+          "start_sec": 11.48,
+          "end_sec": 14.48,
+          "timestamp": "00:11.5–00:14.5",
+          "text": "So spend less on your groceries with Amazon."
+        }
+      ],
+      "full_transcript": "With Amazon Grocery, you can finally spend less on all those vultures who eat your food like your kids and a bunch of other people's kids. No Capacola? Uh, no. So spend less on your groceries with Amazon."
+    },
+    "media/amazon/grocery-fiber-staples-1651592216504856.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 4.48,
+          "timestamp": "00:00–00:04.5",
+          "text": "With Amazon Grocery, you can finally spend less on all the people you love,"
+        },
+        {
+          "start_sec": 4.48,
+          "end_sec": 6.8,
+          "timestamp": "00:04.5–00:06.8",
+          "text": "like your husband and his latest health kit."
+        },
+        {
+          "start_sec": 6.8,
+          "end_sec": 8.96,
+          "timestamp": "00:06.8–00:09",
+          "text": "Hey babe, this cold is not going to cleanse itself."
+        },
+        {
+          "start_sec": 8.96,
+          "end_sec": 11.36,
+          "timestamp": "00:09–00:11.4",
+          "text": "Ha ha! That's disgusting."
+        },
+        {
+          "start_sec": 11.36,
+          "end_sec": 14.96,
+          "timestamp": "00:11.4–00:15",
+          "text": "So spend less on your groceries with Amazon."
+        }
+      ],
+      "full_transcript": "With Amazon Grocery, you can finally spend less on all the people you love, like your husband and his latest health kit. Hey babe, this cold is not going to cleanse itself. Ha ha! That's disgusting. So spend less on your groceries with Amazon."
+    },
+    "media/att/bring-your-phone-video-1001434886017838.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [],
+      "full_transcript": ""
+    },
+    "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [
+        {
+          "start_sec": 0.21,
+          "end_sec": 3.46,
+          "timestamp": "00:00.2–00:03.5",
+          "text": "Caligua Cretace!"
+        },
+        {
+          "start_sec": 3.46,
+          "end_sec": 4.46,
+          "timestamp": "00:03.5–00:04.5",
+          "text": "Come and see!"
+        },
+        {
+          "start_sec": 4.46,
+          "end_sec": 6.46,
+          "timestamp": "00:04.5–00:06.5",
+          "text": "It's holiday time!"
+        },
+        {
+          "start_sec": 6.46,
+          "end_sec": 8.46,
+          "timestamp": "00:06.5–00:08.5",
+          "text": "Everyone is full of joy!"
+        },
+        {
+          "start_sec": 8.46,
+          "end_sec": 10.46,
+          "timestamp": "00:08.5–00:10.5",
+          "text": "Waiting for the party to begin!"
+        },
+        {
+          "start_sec": 10.46,
+          "end_sec": 13.46,
+          "timestamp": "00:10.5–00:13.5",
+          "text": "Families and friends are arriving!"
+        },
+        {
+          "start_sec": 13.46,
+          "end_sec": 15.46,
+          "timestamp": "00:13.5–00:15.5",
+          "text": "Singing and dancing!"
+        },
+        {
+          "start_sec": 15.46,
+          "end_sec": 17.46,
+          "timestamp": "00:15.5–00:17.5",
+          "text": "Happy moments and love!"
+        },
+        {
+          "start_sec": 17.46,
+          "end_sec": 19.46,
+          "timestamp": "00:17.5–00:19.5",
+          "text": "It's a magical night!"
+        },
+        {
+          "start_sec": 19.46,
+          "end_sec": 21.46,
+          "timestamp": "00:19.5–00:21.5",
+          "text": "Sharing laughter, warmth,"
+        },
+        {
+          "start_sec": 21.46,
+          "end_sec": 23.46,
+          "timestamp": "00:21.5–00:23.5",
+          "text": "and heartfelt moments together!"
+        },
+        {
+          "start_sec": 23.46,
+          "end_sec": 27.46,
+          "timestamp": "00:23.5–00:27.5",
+          "text": "Best wishes from Red Roof Country Home!"
+        },
+        {
+          "start_sec": 27.46,
+          "end_sec": 29.46,
+          "timestamp": "00:27.5–00:29.5",
+          "text": "Secret Addict Playroom!"
+        }
+      ],
+      "full_transcript": "Caligua Cretace! Come and see! It's holiday time! Everyone is full of joy! Waiting for the party to begin! Families and friends are arriving! Singing and dancing! Happy moments and love! It's a magical night! Sharing laughter, warmth, and heartfelt moments together! Best wishes from Red Roof Country Home! Secret Addict Playroom!"
+    },
+    "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.22,
+          "timestamp": "00:00–00:03.2",
+          "text": "Calico-created!"
+        },
+        {
+          "start_sec": 3.22,
+          "end_sec": 6.58,
+          "timestamp": "00:03.2–00:06.6",
+          "text": "Red roof cozy cottage is a lovely two-story dollhouse."
+        },
+        {
+          "start_sec": 6.58,
+          "end_sec": 8.98,
+          "timestamp": "00:06.6–00:09",
+          "text": "So many fun things to do at the house!"
+        },
+        {
+          "start_sec": 8.98,
+          "end_sec": 11.78,
+          "timestamp": "00:09–00:11.8",
+          "text": "Enjoy playing with Freya and with your friends!"
+        },
+        {
+          "start_sec": 11.78,
+          "end_sec": 12.9,
+          "timestamp": "00:11.8–00:12.9",
+          "text": "Calico-coulders!"
+        },
+        {
+          "start_sec": 12.9,
+          "end_sec": 15.14,
+          "timestamp": "00:12.9–00:15.1",
+          "text": "Red roof cozy cottage starter home!"
+        }
+      ],
+      "full_transcript": "Calico-created! Red roof cozy cottage is a lovely two-story dollhouse. So many fun things to do at the house! Enjoy playing with Freya and with your friends! Calico-coulders! Red roof cozy cottage starter home!"
+    },
+    "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [],
+      "full_transcript": ""
+    },
+    "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [
+        {
+          "start_sec": 1.71,
+          "end_sec": 4.71,
+          "timestamp": "00:01.7–00:04.7",
+          "text": "Send a free gift secretly to someone special"
+        },
+        {
+          "start_sec": 5.91,
+          "end_sec": 10.5,
+          "timestamp": "00:05.9–00:10.5",
+          "text": "Look out for posters where you live"
+        }
+      ],
+      "full_transcript": "Send a free gift secretly to someone special Look out for posters where you live"
+    },
+    "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [
+        {
+          "start_sec": 1.07,
+          "end_sec": 5.07,
+          "timestamp": "00:01.1–00:05.1",
+          "text": "Send a free gift secretly to someone special."
+        }
+      ],
+      "full_transcript": "Send a free gift secretly to someone special."
+    },
+    "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [],
+      "full_transcript": ""
+    },
+    "media/cursor/demo-first-review-1533986461599660.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.68,
+          "timestamp": "00:00–00:03.7",
+          "text": "One of the really cool things that we found and used a lot internally,"
+        },
+        {
+          "start_sec": 3.68,
+          "end_sec": 5.92,
+          "timestamp": "00:03.7–00:05.9",
+          "text": "having multiple agents run on a single prompt,"
+        },
+        {
+          "start_sec": 5.92,
+          "end_sec": 8.88,
+          "timestamp": "00:05.9–00:08.9",
+          "text": "where before, if you have a bunch of agents go work on a single prompt,"
+        },
+        {
+          "start_sec": 8.88,
+          "end_sec": 11.28,
+          "timestamp": "00:08.9–00:11.3",
+          "text": "they'd come back with four times the code."
+        },
+        {
+          "start_sec": 11.28,
+          "end_sec": 15.6,
+          "timestamp": "00:11.3–00:15.6",
+          "text": "And you said to review a lot more code and it was not that helpful or not that enjoyable."
+        },
+        {
+          "start_sec": 15.6,
+          "end_sec": 19.84,
+          "timestamp": "00:15.6–00:19.8",
+          "text": "Now, they can come back with working prototypes and demos of their work."
+        },
+        {
+          "start_sec": 19.84,
+          "end_sec": 23.44,
+          "timestamp": "00:19.8–00:23.4",
+          "text": "And so you can really quickly move through and see which one gave you the best result."
+        }
+      ],
+      "full_transcript": "One of the really cool things that we found and used a lot internally, having multiple agents run on a single prompt, where before, if you have a bunch of agents go work on a single prompt, they'd come back with four times the code. And you said to review a lot more code and it was not that helpful or not that enjoyable. Now, they can come back with working prototypes and demos of their work. And so you can really quickly move through and see which one gave you the best result."
+    },
+    "media/cursor/review-agent-work-faster-1594766782215046.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.28,
+          "timestamp": "00:00–00:03.3",
+          "text": "So agents can now use a computer, what changes?"
+        },
+        {
+          "start_sec": 3.28,
+          "end_sec": 5.8,
+          "timestamp": "00:03.3–00:05.8",
+          "text": "You do a lot of firing tasks off."
+        },
+        {
+          "start_sec": 5.8,
+          "end_sec": 9.08,
+          "timestamp": "00:05.8–00:09.1",
+          "text": "So instead of planning the work that you're going to do"
+        },
+        {
+          "start_sec": 9.08,
+          "end_sec": 11.32,
+          "timestamp": "00:09.1–00:11.3",
+          "text": "in smaller chunks, you can just do more,"
+        },
+        {
+          "start_sec": 11.32,
+          "end_sec": 12.84,
+          "timestamp": "00:11.3–00:12.8",
+          "text": "and you can fire these tasks off."
+        },
+        {
+          "start_sec": 12.84,
+          "end_sec": 14.32,
+          "timestamp": "00:12.8–00:14.3",
+          "text": "And we'll have four of these running."
+        },
+        {
+          "start_sec": 14.32,
+          "end_sec": 16.2,
+          "timestamp": "00:14.3–00:16.2",
+          "text": "We'll split it across different models."
+        },
+        {
+          "start_sec": 16.2,
+          "end_sec": 18.92,
+          "timestamp": "00:16.2–00:18.9",
+          "text": "And when they come back, they're coming back with a demo."
+        },
+        {
+          "start_sec": 18.92,
+          "end_sec": 21.4,
+          "timestamp": "00:18.9–00:21.4",
+          "text": "So you can actually quickly scan through those demos"
+        },
+        {
+          "start_sec": 21.4,
+          "end_sec": 23.8,
+          "timestamp": "00:21.4–00:23.8",
+          "text": "and see which one got the closest to the idea"
+        },
+        {
+          "start_sec": 23.8,
+          "end_sec": 25.12,
+          "timestamp": "00:23.8–00:25.1",
+          "text": "that you had in your head."
+        }
+      ],
+      "full_transcript": "So agents can now use a computer, what changes? You do a lot of firing tasks off. So instead of planning the work that you're going to do in smaller chunks, you can just do more, and you can fire these tasks off. And we'll have four of these running. We'll split it across different models. And when they come back, they're coming back with a demo. So you can actually quickly scan through those demos and see which one got the closest to the idea that you had in your head."
+    },
+    "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [],
+      "full_transcript": ""
+    },
+    "media/github/automate-release-notes-1123269653856922.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [],
+      "full_transcript": ""
+    },
+    "media/github/one-patch-every-repo-1029248403561261.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [],
+      "full_transcript": ""
+    },
+    "media/hersheys/creme-bars-15s-1419606686685883.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [
+        {
+          "start_sec": 2.42,
+          "end_sec": 14.74,
+          "timestamp": "00:02.4–00:14.7",
+          "text": "New Hershey Salted Caramel and Ophogato Crem bars."
+        }
+      ],
+      "full_transcript": "New Hershey Salted Caramel and Ophogato Crem bars."
+    },
+    "media/hersheys/creme-bars-6s-1071196952278470.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 2.6,
+          "timestamp": "00:00–00:02.6",
+          "text": "New Hershey Salted Caramel and Ophogato Crem bars."
+        },
+        {
+          "start_sec": 2.6,
+          "end_sec": 5.96,
+          "timestamp": "00:02.6–00:06",
+          "text": "I love you, you love me, it's Hershey's, we, we, we, ah!"
+        }
+      ],
+      "full_transcript": "New Hershey Salted Caramel and Ophogato Crem bars. I love you, you love me, it's Hershey's, we, we, we, ah!"
+    },
+    "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 3.56,
+          "timestamp": "00:00–00:03.6",
+          "text": "Being a long-distance sister is not for the week, it should actually be illegal."
+        },
+        {
+          "start_sec": 3.56,
+          "end_sec": 6.64,
+          "timestamp": "00:03.6–00:06.6",
+          "text": "So I will ask her to do the most random things with me and you already know I'm bringing my"
+        },
+        {
+          "start_sec": 6.64,
+          "end_sec": 9.24,
+          "timestamp": "00:06.6–00:09.2",
+          "text": "JBL sound gear clips because road trip with the sister."
+        },
+        {
+          "start_sec": 9.24,
+          "end_sec": 11.68,
+          "timestamp": "00:09.2–00:11.7",
+          "text": "I was like, let's go to Salt Lake City and do a 5K."
+        },
+        {
+          "start_sec": 11.68,
+          "end_sec": 15.36,
+          "timestamp": "00:11.7–00:15.4",
+          "text": "And then let's go to music festival after and she was like, okay, she also cooked with this"
+        },
+        {
+          "start_sec": 15.36,
+          "end_sec": 18.96,
+          "timestamp": "00:15.4–00:19",
+          "text": "hairstyle. Should I do stuff like this more? I feel like I'm so basic with my hair."
+        },
+        {
+          "start_sec": 18.96,
+          "end_sec": 22.4,
+          "timestamp": "00:19–00:22.4",
+          "text": "But JBL actually had an activation at the festival which was so much fun."
+        },
+        {
+          "start_sec": 22.4,
+          "end_sec": 25.52,
+          "timestamp": "00:22.4–00:25.5",
+          "text": "We literally just played quite literally dance the night away, which I feel like we both"
+        },
+        {
+          "start_sec": 25.52,
+          "end_sec": 29.44,
+          "timestamp": "00:25.5–00:29.4",
+          "text": "needed. And then the next day it was the 5K. I was terrified because my sister is like really"
+        },
+        {
+          "start_sec": 29.44,
+          "end_sec": 32.64,
+          "timestamp": "00:29.4–00:32.6",
+          "text": "good at running. And I'm definitely a beginner. But we were able to talk and listen to our"
+        },
+        {
+          "start_sec": 32.64,
+          "end_sec": 36.8,
+          "timestamp": "00:32.6–00:36.8",
+          "text": "music because of the open sound technology on the sound gear clips, which is why I'm obsessed"
+        },
+        {
+          "start_sec": 36.8,
+          "end_sec": 41.04,
+          "timestamp": "00:36.8–00:41",
+          "text": "with them. And then sadly, it was time to say goodbye. My fiance picked me up from the airport."
+        },
+        {
+          "start_sec": 41.04,
+          "end_sec": 43.04,
+          "timestamp": "00:41–00:43",
+          "text": "Yeah, I'm just grateful I have a yes sister."
+        }
+      ],
+      "full_transcript": "Being a long-distance sister is not for the week, it should actually be illegal. So I will ask her to do the most random things with me and you already know I'm bringing my JBL sound gear clips because road trip with the sister. I was like, let's go to Salt Lake City and do a 5K. And then let's go to music festival after and she was like, okay, she also cooked with this hairstyle. Should I do stuff like this more? I feel like I'm so basic with my hair. But JBL actually had an activation at the festival which was so much fun. We literally just played quite literally dance the night away, which I feel like we both needed. And then the next day it was the 5K. I was terrified because my sister is like really good at running. And I'm definitely a beginner. But we were able to talk and listen to our music because of the open sound technology on the sound gear clips, which is why I'm obsessed with them. And then sadly, it was time to say goodbye. My fiance picked me up from the airport. Yeah, I'm just grateful I have a yes sister."
+    },
+    "media/jbl/soundgear-sisters-training-1022795287549995.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 4.2,
+          "timestamp": "00:00–00:04.2",
+          "text": "Get away some light energy going like this, tighten your core, shoulders back, keep your arms close to you."
+        },
+        {
+          "start_sec": 4.4,
+          "end_sec": 8.34,
+          "timestamp": "00:04.4–00:08.3",
+          "text": "That y'all said, we're in Salt Lake City, we're about to do a 5k."
+        },
+        {
+          "start_sec": 8.34,
+          "end_sec": 10.18,
+          "timestamp": "00:08.3–00:10.2",
+          "text": "I brought my sister. She's queen of running."
+        },
+        {
+          "start_sec": 10.18,
+          "end_sec": 12.3,
+          "timestamp": "00:10.2–00:12.3",
+          "text": "I don't know about queen of running."
+        },
+        {
+          "start_sec": 14.38,
+          "end_sec": 15.52,
+          "timestamp": "00:14.4–00:15.5",
+          "text": "You're joking."
+        },
+        {
+          "start_sec": 16.32,
+          "end_sec": 16.98,
+          "timestamp": "00:16.3–00:17",
+          "text": "Pray for us."
+        },
+        {
+          "start_sec": 16.98,
+          "end_sec": 19.38,
+          "timestamp": "00:17–00:19.4",
+          "text": "Pray for her. She's going to want to need your prayers right now."
+        },
+        {
+          "start_sec": 19.48,
+          "end_sec": 25.42,
+          "timestamp": "00:19.5–00:25.4",
+          "text": "Okay, Seth, I made sure to bring my JBL sound gear clips because I want to be able to yap saying we live hours away from each other now."
+        },
+        {
+          "start_sec": 25.42,
+          "end_sec": 28.26,
+          "timestamp": "00:25.4–00:28.3",
+          "text": "So it's so important to me that we still get to like hang out."
+        },
+        {
+          "start_sec": 28.26,
+          "end_sec": 33.96,
+          "timestamp": "00:28.3–00:34",
+          "text": "Oh my gosh, the altitude was making it so hard, but we pushed through and I love that open sound technology that they have on these."
+        },
+        {
+          "start_sec": 33.96,
+          "end_sec": 39.06,
+          "timestamp": "00:34–00:39.1",
+          "text": "And just that I could listen to my music but hear everything around me because my favorite thing about running clubs is just the energy."
+        },
+        {
+          "start_sec": 39.06,
+          "end_sec": 42.36,
+          "timestamp": "00:39.1–00:42.4",
+          "text": "Everyone's rooting each other on my favorite thing about having a big sister."
+        },
+        {
+          "start_sec": 42.36,
+          "end_sec": 46.26,
+          "timestamp": "00:42.4–00:46.3",
+          "text": "It's just she pushes me to always try my best and just to have fun at the end of the day."
+        },
+        {
+          "start_sec": 46.96,
+          "end_sec": 48.56,
+          "timestamp": "00:47–00:48.6",
+          "text": "So thanks mom for a built-in bestie."
+        },
+        {
+          "start_sec": 48.56,
+          "end_sec": 51.66,
+          "timestamp": "00:48.6–00:51.7",
+          "text": "We stopped by the JBL activation of the enemy, these cute little key chains."
+        },
+        {
+          "start_sec": 51.66,
+          "end_sec": 53.76,
+          "timestamp": "00:51.7–00:53.8",
+          "text": "Oh wow, we had so much freaking fun."
+        }
+      ],
+      "full_transcript": "Get away some light energy going like this, tighten your core, shoulders back, keep your arms close to you. That y'all said, we're in Salt Lake City, we're about to do a 5k. I brought my sister. She's queen of running. I don't know about queen of running. You're joking. Pray for us. Pray for her. She's going to want to need your prayers right now. Okay, Seth, I made sure to bring my JBL sound gear clips because I want to be able to yap saying we live hours away from each other now. So it's so important to me that we still get to like hang out. Oh my gosh, the altitude was making it so hard, but we pushed through and I love that open sound technology that they have on these. And just that I could listen to my music but hear everything around me because my favorite thing about running clubs is just the energy. Everyone's rooting each other on my favorite thing about having a big sister. It's just she pushes me to always try my best and just to have fun at the end of the day. So thanks mom for a built-in bestie. We stopped by the JBL activation of the enemy, these cute little key chains. Oh wow, we had so much freaking fun."
+    },
+    "media/lovable/tools-that-fit-15s-2671352843267916.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [],
+      "full_transcript": ""
+    },
+    "media/lovable/tools-that-fit-35s-1553684446562893.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 4.48,
+          "timestamp": "00:00–00:04.5",
+          "text": "If you run a salon half of your clients are trying to book appointments after you've closed,"
+        },
+        {
+          "start_sec": 4.48,
+          "end_sec": 9.44,
+          "timestamp": "00:04.5–00:09.4",
+          "text": "and by morning, they've already booked somewhere out. So I do this unlovable. I asked it to build"
+        },
+        {
+          "start_sec": 9.44,
+          "end_sec": 13.92,
+          "timestamp": "00:09.4–00:13.9",
+          "text": "a booking assistant that answers customers, checks availability and takes deposits,"
+        },
+        {
+          "start_sec": 13.92,
+          "end_sec": 19.04,
+          "timestamp": "00:13.9–00:19",
+          "text": "and I didn't set anything up for the AI part. I just asked for it. Now I'll be the customer."
+        },
+        {
+          "start_sec": 19.04,
+          "end_sec": 24.56,
+          "timestamp": "00:19–00:24.6",
+          "text": "Hi, how much is a baleage, and do you have anything for Thursday? It clearly understood my voice"
+        },
+        {
+          "start_sec": 24.56,
+          "end_sec": 29.68,
+          "timestamp": "00:24.6–00:29.7",
+          "text": "note, answered with prices, and found a slot and sent a deposit link. And I just wake up to the"
+        },
+        {
+          "start_sec": 29.68,
+          "end_sec": 37.28,
+          "timestamp": "00:29.7–00:37.3",
+          "text": "booking. Your phone should not be your receptionist. Build one unlovable. The link's down below."
+        }
+      ],
+      "full_transcript": "If you run a salon half of your clients are trying to book appointments after you've closed, and by morning, they've already booked somewhere out. So I do this unlovable. I asked it to build a booking assistant that answers customers, checks availability and takes deposits, and I didn't set anything up for the AI part. I just asked for it. Now I'll be the customer. Hi, how much is a baleage, and do you have anything for Thursday? It clearly understood my voice note, answered with prices, and found a slot and sent a deposit link. And I just wake up to the booking. Your phone should not be your receptionist. Build one unlovable. The link's down below."
+    },
+    "media/red-bull/festive-plans-1-1141689365129194.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 4.0,
+          "timestamp": "00:00–00:04",
+          "text": "Bring it on, yeah, this Christmas time is a Christmas time"
+        }
+      ],
+      "full_transcript": "Bring it on, yeah, this Christmas time is a Christmas time"
+    },
+    "media/red-bull/festive-plans-2-4732549503647523.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 4.0,
+          "timestamp": "00:00–00:04",
+          "text": "Bring it on, yeah, this Christmas time is a Christmas time"
+        }
+      ],
+      "full_transcript": "Bring it on, yeah, this Christmas time is a Christmas time"
+    },
+    "media/samsung/fold8-keep-group-chats-1127073049896464.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 2.0,
+          "timestamp": "00:00–00:02",
+          "text": "What's holding you back?"
+        },
+        {
+          "start_sec": 2.0,
+          "end_sec": 4.0,
+          "timestamp": "00:02–00:04",
+          "text": "He's worried about being the green bubble guy."
+        },
+        {
+          "start_sec": 4.0,
+          "end_sec": 6.0,
+          "timestamp": "00:04–00:06",
+          "text": "No need to shame the green bubbles anymore."
+        },
+        {
+          "start_sec": 6.0,
+          "end_sec": 8.0,
+          "timestamp": "00:06–00:08",
+          "text": "Photos and videos, they're clear."
+        },
+        {
+          "start_sec": 8.0,
+          "end_sec": 10.0,
+          "timestamp": "00:08–00:10",
+          "text": "Imogene reactions?"
+        },
+        {
+          "start_sec": 10.0,
+          "end_sec": 12.0,
+          "timestamp": "00:10–00:12",
+          "text": "The three little dots at the bottom of my text."
+        },
+        {
+          "start_sec": 12.0,
+          "end_sec": 14.0,
+          "timestamp": "00:12–00:14",
+          "text": "Dot, dot, dot. Welcome to the team buddy."
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 16.0,
+          "timestamp": "00:14–00:16",
+          "text": "Up great to a better phone, keep the group jets."
+        }
+      ],
+      "full_transcript": "What's holding you back? He's worried about being the green bubble guy. No need to shame the green bubbles anymore. Photos and videos, they're clear. Imogene reactions? The three little dots at the bottom of my text. Dot, dot, dot. Welcome to the team buddy. Up great to a better phone, keep the group jets."
+    },
+    "media/samsung/fold8-quick-share-2640137879781161.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 2.0,
+          "timestamp": "00:00–00:02",
+          "text": "You're afraid of switching your phone?"
+        },
+        {
+          "start_sec": 2.0,
+          "end_sec": 3.0,
+          "timestamp": "00:02–00:03",
+          "text": "You've taught me."
+        },
+        {
+          "start_sec": 3.0,
+          "end_sec": 4.0,
+          "timestamp": "00:03–00:04",
+          "text": "What's the deal?"
+        },
+        {
+          "start_sec": 4.0,
+          "end_sec": 6.0,
+          "timestamp": "00:04–00:06",
+          "text": "I just want to be free to air drop my friends."
+        },
+        {
+          "start_sec": 6.0,
+          "end_sec": 8.0,
+          "timestamp": "00:06–00:08",
+          "text": "I want to be free to share my photos."
+        },
+        {
+          "start_sec": 8.0,
+          "end_sec": 9.0,
+          "timestamp": "00:08–00:09",
+          "text": "But this has QuickShare,"
+        },
+        {
+          "start_sec": 9.0,
+          "end_sec": 11.0,
+          "timestamp": "00:09–00:11",
+          "text": "which is now compatible with AirDrop."
+        },
+        {
+          "start_sec": 11.0,
+          "end_sec": 12.0,
+          "timestamp": "00:11–00:12",
+          "text": "Okay, I'm ready."
+        },
+        {
+          "start_sec": 12.0,
+          "end_sec": 14.0,
+          "timestamp": "00:12–00:14",
+          "text": "QuickShare with anyone."
+        },
+        {
+          "start_sec": 14.0,
+          "end_sec": 15.0,
+          "timestamp": "00:14–00:15",
+          "text": "I just need my shirt off."
+        }
+      ],
+      "full_transcript": "You're afraid of switching your phone? You've taught me. What's the deal? I just want to be free to air drop my friends. I want to be free to share my photos. But this has QuickShare, which is now compatible with AirDrop. Okay, I'm ready. QuickShare with anyone. I just need my shirt off."
+    },
+    "media/starbucks/payment-and-rewards-1154833236943632.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [],
+      "full_transcript": ""
+    },
+    "media/starbucks/scheduled-pickup-1094349916323568.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [],
+      "full_transcript": ""
+    },
+    "media/stripe/get-paid-without-code-956203527035969.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [],
+      "full_transcript": ""
+    },
+    "media/stripe/share-a-payment-link-1683921193299585.mp4": {
+      "audio_language": "en",
+      "transcript_segments": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 4.2,
+          "timestamp": "00:00–00:04.2",
+          "text": "I was testing countless payment systems for my consulting business and I finally found"
+        },
+        {
+          "start_sec": 4.2,
+          "end_sec": 6.2,
+          "timestamp": "00:04.2–00:06.2",
+          "text": "something that actually changed how I work."
+        },
+        {
+          "start_sec": 6.2,
+          "end_sec": 10.18,
+          "timestamp": "00:06.2–00:10.2",
+          "text": "I use Stripes payment links and it literally takes like 30 seconds."
+        },
+        {
+          "start_sec": 10.18,
+          "end_sec": 13.24,
+          "timestamp": "00:10.2–00:13.2",
+          "text": "Simply create a link, send it to the client and get paid instantly."
+        },
+        {
+          "start_sec": 13.24,
+          "end_sec": 15.24,
+          "timestamp": "00:13.2–00:15.2",
+          "text": "But here's a hidden feature I discovered."
+        },
+        {
+          "start_sec": 15.24,
+          "end_sec": 17.28,
+          "timestamp": "00:15.2–00:17.3",
+          "text": "You can embed these payment links anywhere."
+        },
+        {
+          "start_sec": 17.28,
+          "end_sec": 20.92,
+          "timestamp": "00:17.3–00:20.9",
+          "text": "Your website, email signature or even social media bios."
+        },
+        {
+          "start_sec": 20.92,
+          "end_sec": 23.2,
+          "timestamp": "00:20.9–00:23.2",
+          "text": "Clients can pay with whatever method they prefer."
+        },
+        {
+          "start_sec": 23.2,
+          "end_sec": 25.96,
+          "timestamp": "00:23.2–00:26",
+          "text": "Cards, wallets or even local payment methods."
+        },
+        {
+          "start_sec": 25.96,
+          "end_sec": 30.24,
+          "timestamp": "00:26–00:30.2",
+          "text": "The dashboard shows everything in real time, who paid when, from where."
+        },
+        {
+          "start_sec": 30.24,
+          "end_sec": 32.76,
+          "timestamp": "00:30.2–00:32.8",
+          "text": "All the compliance and security stuff already built in."
+        },
+        {
+          "start_sec": 32.76,
+          "end_sec": 35.72,
+          "timestamp": "00:32.8–00:35.7",
+          "text": "I went from chasing payments to just receiving them."
+        },
+        {
+          "start_sec": 35.72,
+          "end_sec": 39.28,
+          "timestamp": "00:35.7–00:39.3",
+          "text": "Last quarter, I processed payments from 12 different countries."
+        },
+        {
+          "start_sec": 39.28,
+          "end_sec": 41.24,
+          "timestamp": "00:39.3–00:41.2",
+          "text": "Same simple workflow for each one."
+        },
+        {
+          "start_sec": 41.24,
+          "end_sec": 44.52,
+          "timestamp": "00:41.2–00:44.5",
+          "text": "If you're still juggling multiple payment tools, you're making it harder than it needs"
+        },
+        {
+          "start_sec": 44.52,
+          "end_sec": 45.52,
+          "timestamp": "00:44.5–00:45.5",
+          "text": "to be."
+        },
+        {
+          "start_sec": 45.52,
+          "end_sec": 46.28,
+          "timestamp": "00:45.5–00:46.3",
+          "text": "Check out Stripe today."
+        }
+      ],
+      "full_transcript": "I was testing countless payment systems for my consulting business and I finally found something that actually changed how I work. I use Stripes payment links and it literally takes like 30 seconds. Simply create a link, send it to the client and get paid instantly. But here's a hidden feature I discovered. You can embed these payment links anywhere. Your website, email signature or even social media bios. Clients can pay with whatever method they prefer. Cards, wallets or even local payment methods. The dashboard shows everything in real time, who paid when, from where. All the compliance and security stuff already built in. I went from chasing payments to just receiving them. Last quarter, I processed payments from 12 different countries. Same simple workflow for each one. If you're still juggling multiple payment tools, you're making it harder than it needs to be. Check out Stripe today."
+    }
+  }
+}
